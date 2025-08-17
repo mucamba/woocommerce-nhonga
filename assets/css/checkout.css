@@ -1,0 +1,313 @@
+/* Estilos para checkout Nhonga */
+.woocommerce #nhonga-payment-fields {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 20px;
+    margin: 15px 0;
+}
+
+.woocommerce #nhonga-payment-fields .form-row {
+    margin-bottom: 15px;
+}
+
+.woocommerce #nhonga-payment-fields label {
+    font-weight: 600;
+    color: #333;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.woocommerce #nhonga-payment-fields .required {
+    color: #e74c3c;
+}
+
+.woocommerce #nhonga-payment-fields select,
+.woocommerce #nhonga-payment-fields input[type="tel"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+.woocommerce #nhonga-payment-fields select:focus,
+.woocommerce #nhonga-payment-fields input[type="tel"]:focus {
+    border-color: #0073aa;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 115, 170, 0.3);
+}
+
+.woocommerce #nhonga-payment-fields input.error {
+    border-color: #e74c3c;
+    box-shadow: 0 0 5px rgba(231, 76, 60, 0.3);
+}
+
+.woocommerce #nhonga-payment-fields small {
+    color: #666;
+    font-size: 12px;
+    display: block;
+    margin-top: 5px;
+}
+
+/* Campos mobile */
+#nhonga-mobile-fields {
+    background: #fff;
+    border: 1px solid #e1e1e1;
+    border-radius: 4px;
+    padding: 15px;
+    margin-top: 10px;
+}
+
+/* Aviso de cartão */
+#nhonga-card-notice {
+    background: #e7f3ff;
+    border: 1px solid #b3d9ff;
+    border-radius: 4px;
+    padding: 15px;
+    margin-top: 10px;
+}
+
+#nhonga-card-notice em {
+    color: #0073aa;
+    font-style: normal;
+}
+
+/* Ícones de método de pagamento */
+.nhonga-method-icon {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-right: 8px;
+    vertical-align: middle;
+}
+
+.nhonga-method-icon.mpesa {
+    background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNCIgZmlsbD0iIzAwOTk0NCIvPgo8dGV4dCB4PSIxMiIgeT0iMTUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSI4IiBmaWxsPSJ3aGl0ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+TTwvdGV4dD4KPC9zdmc+');
+}
+
+.nhonga-method-icon.emola {
+    background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNCIgZmlsbD0iI0ZGNjkwMCIvPgo8dGV4dCB4PSIxMiIgeT0iMTUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSI4IiBmaWxsPSJ3aGl0ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RTwvdGV4dD4KPC9zdmc+');
+}
+
+.nhonga-method-icon.card {
+    background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNCIgZmlsbD0iIzMzNzNkYyIvPgo8dGV4dCB4PSIxMiIgeT0iMTUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSI4IiBmaWxsPSJ3aGl0ZSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QzwvdGV4dD4KPC9zdmc+');
+}
+
+/* Erros */
+.nhonga-error {
+    color: #e74c3c;
+    font-size: 12px;
+    margin-top: 5px;
+    display: block;
+}
+
+/* Status de pagamento */
+.nhonga-payment-status {
+    text-align: center;
+    padding: 30px 20px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.nhonga-payment-status h3 {
+    margin: 0 0 15px 0;
+    color: #333;
+    font-size: 18px;
+}
+
+.nhonga-payment-status p {
+    margin: 0 0 20px 0;
+    color: #666;
+}
+
+.nhonga-status-indicator {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.nhonga-status-indicator .spinner {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #0073aa;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Sucesso */
+.nhonga-payment-success {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.nhonga-payment-success .success-icon {
+    font-size: 48px;
+    color: #27ae60;
+    margin-bottom: 15px;
+}
+
+.nhonga-payment-success h3 {
+    color: #27ae60;
+    margin: 0 0 10px 0;
+}
+
+/* Erro/Cancelado */
+.nhonga-payment-cancelled,
+.nhonga-payment-timeout {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.nhonga-payment-cancelled .error-icon,
+.nhonga-payment-timeout .warning-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.nhonga-payment-cancelled .error-icon {
+    color: #e74c3c;
+}
+
+.nhonga-payment-timeout .warning-icon {
+    color: #f39c12;
+}
+
+.nhonga-payment-cancelled h3 {
+    color: #e74c3c;
+    margin: 0 0 10px 0;
+}
+
+.nhonga-payment-timeout h3 {
+    color: #f39c12;
+    margin: 0 0 10px 0;
+}
+
+/* Botões */
+.nhonga-payment-cancelled .button,
+.nhonga-payment-timeout .button {
+    background: #0073aa;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.nhonga-payment-cancelled .button:hover,
+.nhonga-payment-timeout .button:hover {
+    background: #005177;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .woocommerce #nhonga-payment-fields {
+        padding: 15px;
+        margin: 10px 0;
+    }
+    
+    .nhonga-payment-status {
+        padding: 20px 15px;
+        margin: 15px 0;
+    }
+    
+    .nhonga-payment-status h3 {
+        font-size: 16px;
+    }
+    
+    .nhonga-status-indicator {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+
+/* Animações */
+.nhonga-payment-fields {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Estados de loading */
+.nhonga-loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.nhonga-loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 20px;
+    height: 20px;
+    margin: -10px 0 0 -10px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #0073aa;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+/* Melhorias de acessibilidade */
+.woocommerce #nhonga-payment-fields select:focus,
+.woocommerce #nhonga-payment-fields input:focus {
+    outline: 2px solid #0073aa;
+    outline-offset: 2px;
+}
+
+/* Tema escuro (se suportado) */
+@media (prefers-color-scheme: dark) {
+    .woocommerce #nhonga-payment-fields {
+        background: #2c2c2c;
+        border-color: #444;
+        color: #fff;
+    }
+    
+    .woocommerce #nhonga-payment-fields label {
+        color: #fff;
+    }
+    
+    .woocommerce #nhonga-payment-fields select,
+    .woocommerce #nhonga-payment-fields input[type="tel"] {
+        background: #333;
+        border-color: #555;
+        color: #fff;
+    }
+    
+    #nhonga-mobile-fields {
+        background: #333;
+        border-color: #555;
+    }
+    
+    .nhonga-payment-status {
+        background: #2c2c2c;
+        color: #fff;
+    }
+}
+

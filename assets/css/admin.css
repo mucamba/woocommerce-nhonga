@@ -1,0 +1,442 @@
+/* Estilos para área administrativa do Nhonga */
+
+/* Container principal das configurações */
+.woocommerce_page_wc-settings .nhonga-settings {
+    max-width: 800px;
+}
+
+/* Seções de configuração */
+.nhonga-settings-section {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.nhonga-settings-section h3 {
+    background: #f1f1f1;
+    margin: 0;
+    padding: 15px 20px;
+    border-bottom: 1px solid #ccd0d4;
+    font-size: 14px;
+    font-weight: 600;
+    color: #23282d;
+}
+
+/* Teste de conexão */
+#nhonga-connection-test {
+    margin-top: 10px;
+}
+
+#test-nhonga-connection {
+    background: #0073aa;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background-color 0.3s ease;
+}
+
+#test-nhonga-connection:hover {
+    background: #005177;
+}
+
+#test-nhonga-connection:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+#connection-test-result {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 4px;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+#connection-test-result span[style*="green"] {
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+    padding: 8px 12px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+#connection-test-result span[style*="red"] {
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+    color: #721c24;
+    padding: 8px 12px;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+/* Detalhes da conexão */
+.nhonga-connection-details {
+    margin-top: 10px;
+    padding: 12px;
+    background: #f0f8f0;
+    border-left: 4px solid #46b450;
+    border-radius: 0 4px 4px 0;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.nhonga-connection-details strong {
+    color: #155724;
+}
+
+/* Avisos de modo de pagamento */
+.nhonga-mode-notice td {
+    padding: 15px 20px !important;
+    background: rgba(0, 115, 170, 0.1) !important;
+    border-left: 4px solid #0073aa !important;
+}
+
+.nhonga-mode-notice[style*="#46b450"] td {
+    background: rgba(70, 180, 80, 0.1) !important;
+    border-left-color: #46b450 !important;
+}
+
+.nhonga-mode-notice[style*="#f56e28"] td {
+    background: rgba(245, 110, 40, 0.1) !important;
+    border-left-color: #f56e28 !important;
+}
+
+/* Aviso de ambiente */
+.nhonga-env-notice td {
+    padding: 15px 20px !important;
+    background: #fff3cd !important;
+    border-left: 4px solid #ffc107 !important;
+}
+
+.nhonga-env-notice strong {
+    color: #856404;
+}
+
+/* Informações de debug */
+.nhonga-debug-info td {
+    padding: 15px 20px !important;
+    background: #e7f3ff !important;
+    border-left: 4px solid #0073aa !important;
+}
+
+.nhonga-debug-info strong {
+    color: #004085;
+}
+
+/* Campos de formulário personalizados */
+.woocommerce_page_wc-settings .forminp-multiselect {
+    min-height: 120px;
+}
+
+.woocommerce_page_wc-settings .forminp-multiselect select {
+    height: auto;
+    min-height: 120px;
+}
+
+/* Tooltips melhorados */
+.woocommerce-help-tip {
+    position: relative;
+}
+
+.woocommerce-help-tip:hover::after {
+    background: #333;
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 12px;
+    line-height: 1.4;
+    max-width: 300px;
+    word-wrap: break-word;
+    z-index: 9999;
+}
+
+/* Indicadores de status */
+.nhonga-status-indicator {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-weight: 500;
+}
+
+.nhonga-status-indicator.active {
+    background: #d4edda;
+    color: #155724;
+}
+
+.nhonga-status-indicator.inactive {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.nhonga-status-indicator.testing {
+    background: #fff3cd;
+    color: #856404;
+}
+
+/* Seção de logs */
+.nhonga-logs-section {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-top: 20px;
+}
+
+.nhonga-logs-header {
+    background: #f1f1f1;
+    padding: 12px 16px;
+    border-bottom: 1px solid #ddd;
+    font-weight: 600;
+}
+
+.nhonga-logs-content {
+    max-height: 400px;
+    overflow-y: auto;
+    padding: 0;
+}
+
+.nhonga-log-entry {
+    padding: 8px 16px;
+    border-bottom: 1px solid #eee;
+    font-family: monospace;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.nhonga-log-entry:last-child {
+    border-bottom: none;
+}
+
+.nhonga-log-entry.error {
+    background: #fdf2f2;
+    border-left: 3px solid #e74c3c;
+}
+
+.nhonga-log-entry.warning {
+    background: #fffbf2;
+    border-left: 3px solid #f39c12;
+}
+
+.nhonga-log-entry.info {
+    background: #f2f8ff;
+    border-left: 3px solid #3498db;
+}
+
+.nhonga-log-timestamp {
+    color: #666;
+    font-weight: 600;
+}
+
+.nhonga-log-message {
+    color: #333;
+    margin-left: 10px;
+}
+
+/* Botões de ação */
+.nhonga-action-buttons {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.nhonga-action-button {
+    background: #f1f1f1;
+    border: 1px solid #ccc;
+    color: #333;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.nhonga-action-button:hover {
+    background: #e6e6e6;
+    border-color: #999;
+}
+
+.nhonga-action-button.primary {
+    background: #0073aa;
+    border-color: #0073aa;
+    color: white;
+}
+
+.nhonga-action-button.primary:hover {
+    background: #005177;
+    border-color: #005177;
+}
+
+.nhonga-action-button.danger {
+    background: #e74c3c;
+    border-color: #e74c3c;
+    color: white;
+}
+
+.nhonga-action-button.danger:hover {
+    background: #c0392b;
+    border-color: #c0392b;
+}
+
+/* Estatísticas */
+.nhonga-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.nhonga-stat-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 16px;
+    text-align: center;
+}
+
+.nhonga-stat-number {
+    font-size: 24px;
+    font-weight: 700;
+    color: #0073aa;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.nhonga-stat-label {
+    font-size: 12px;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .nhonga-action-buttons {
+        flex-direction: column;
+    }
+    
+    .nhonga-action-button {
+        text-align: center;
+    }
+    
+    .nhonga-stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .nhonga-mode-notice td,
+    .nhonga-env-notice td,
+    .nhonga-debug-info td {
+        padding: 12px 15px !important;
+    }
+}
+
+/* Animações */
+.nhonga-fade-in {
+    animation: nhongaFadeIn 0.3s ease-in-out;
+}
+
+@keyframes nhongaFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.nhonga-slide-down {
+    animation: nhongaSlideDown 0.3s ease-in-out;
+}
+
+@keyframes nhongaSlideDown {
+    from {
+        opacity: 0;
+        max-height: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        max-height: 200px;
+        transform: translateY(0);
+    }
+}
+
+/* Estados de loading */
+.nhonga-loading {
+    position: relative;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.nhonga-loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 16px;
+    height: 16px;
+    margin: -8px 0 0 -8px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #0073aa;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Melhorias de acessibilidade */
+.nhonga-action-button:focus,
+#test-nhonga-connection:focus {
+    outline: 2px solid #0073aa;
+    outline-offset: 2px;
+}
+
+/* Tema escuro (WordPress 5.7+) */
+@media (prefers-color-scheme: dark) {
+    .nhonga-settings-section {
+        background: #1e1e1e;
+        border-color: #3c434a;
+    }
+    
+    .nhonga-settings-section h3 {
+        background: #2c2c2c;
+        border-color: #3c434a;
+        color: #f0f0f1;
+    }
+    
+    .nhonga-stat-card {
+        background: #1e1e1e;
+        border-color: #3c434a;
+    }
+    
+    .nhonga-logs-section {
+        background: #1e1e1e;
+        border-color: #3c434a;
+    }
+    
+    .nhonga-logs-header {
+        background: #2c2c2c;
+        border-color: #3c434a;
+        color: #f0f0f1;
+    }
+    
+    .nhonga-log-entry {
+        border-color: #3c434a;
+        color: #f0f0f1;
+    }
+}
+

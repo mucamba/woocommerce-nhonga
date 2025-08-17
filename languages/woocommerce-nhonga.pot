@@ -1,0 +1,367 @@
+# Translation file for WooCommerce Nhonga Payment Gateway
+# Copyright (C) 2025 Nhonga Payment Solutions
+# This file is distributed under the same license as the plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: WooCommerce Nhonga Payment Gateway 1.0.0\n"
+"Report-Msgid-Bugs-To: suporte@nhonga.net\n"
+"POT-Creation-Date: 2025-08-17 12:00+0000\n"
+"PO-Revision-Date: 2025-08-17 12:00+0000\n"
+"Last-Translator: Nhonga Team <suporte@nhonga.net>\n"
+"Language-Team: Portuguese (Brazil)\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.0\n"
+
+# Plugin Information
+msgid "WooCommerce Nhonga Payment Gateway"
+msgstr "Gateway de Pagamento Nhonga para WooCommerce"
+
+msgid "Aceite pagamentos via M-Pesa, e-Mola e cartões usando a API Nhonga.net"
+msgstr "Aceite pagamentos via M-Pesa, e-Mola e cartões usando a API Nhonga.net"
+
+# Admin Settings
+msgid "Ativar/Desativar"
+msgstr "Ativar/Desativar"
+
+msgid "Ativar Nhonga Payment Gateway"
+msgstr "Ativar Gateway de Pagamento Nhonga"
+
+msgid "Título"
+msgstr "Título"
+
+msgid "Título que o cliente verá durante o checkout."
+msgstr "Título que o cliente verá durante o checkout."
+
+msgid "Pagamento Nhonga"
+msgstr "Pagamento Nhonga"
+
+msgid "Descrição"
+msgstr "Descrição"
+
+msgid "Descrição que o cliente verá durante o checkout."
+msgstr "Descrição que o cliente verá durante o checkout."
+
+msgid "Pague com M-Pesa, e-Mola ou cartão de forma segura."
+msgstr "Pague com M-Pesa, e-Mola ou cartão de forma segura."
+
+msgid "Credenciais da API"
+msgstr "Credenciais da API"
+
+msgid "Obtenha suas credenciais em https://nhonga.net/dashboard"
+msgstr "Obtenha suas credenciais em https://nhonga.net/dashboard"
+
+msgid "Chave da API"
+msgstr "Chave da API"
+
+msgid "Sua chave da API Nhonga."
+msgstr "Sua chave da API Nhonga."
+
+msgid "Chave Secreta"
+msgstr "Chave Secreta"
+
+msgid "Sua chave secreta da API Nhonga."
+msgstr "Sua chave secreta da API Nhonga."
+
+msgid "Ambiente"
+msgstr "Ambiente"
+
+msgid "Selecione o ambiente para processar pagamentos."
+msgstr "Selecione o ambiente para processar pagamentos."
+
+msgid "Teste (Sandbox)"
+msgstr "Teste (Sandbox)"
+
+msgid "Produção (Live)"
+msgstr "Produção (Live)"
+
+msgid "Configurações de Pagamento"
+msgstr "Configurações de Pagamento"
+
+msgid "Modo de Pagamento"
+msgstr "Modo de Pagamento"
+
+msgid "Escolha como os clientes farão o pagamento."
+msgstr "Escolha como os clientes farão o pagamento."
+
+msgid "Redirecionar para Nhonga (Recomendado)"
+msgstr "Redirecionar para Nhonga (Recomendado)"
+
+msgid "Pagamento Direto na Loja"
+msgstr "Pagamento Direto na Loja"
+
+msgid "Permitir Ambos"
+msgstr "Permitir Ambos"
+
+msgid "Métodos Permitidos"
+msgstr "Métodos Permitidos"
+
+msgid "Selecione os métodos de pagamento disponíveis."
+msgstr "Selecione os métodos de pagamento disponíveis."
+
+msgid "M-Pesa"
+msgstr "M-Pesa"
+
+msgid "e-Mola"
+msgstr "e-Mola"
+
+msgid "Cartões (Visa/Mastercard)"
+msgstr "Cartões (Visa/Mastercard)"
+
+msgid "Configurações Avançadas"
+msgstr "Configurações Avançadas"
+
+msgid "Status do Pedido"
+msgstr "Status do Pedido"
+
+msgid "Status do pedido após pagamento bem-sucedido."
+msgstr "Status do pedido após pagamento bem-sucedido."
+
+msgid "Processando"
+msgstr "Processando"
+
+msgid "Concluído"
+msgstr "Concluído"
+
+msgid "Redirecionamento Automático"
+msgstr "Redirecionamento Automático"
+
+msgid "Redirecionar automaticamente após confirmar pedido"
+msgstr "Redirecionar automaticamente após confirmar pedido"
+
+msgid "Se ativado, o cliente será redirecionado imediatamente para o pagamento."
+msgstr "Se ativado, o cliente será redirecionado imediatamente para o pagamento."
+
+msgid "Log de Debug"
+msgstr "Log de Debug"
+
+msgid "Ativar logging"
+msgstr "Ativar logging"
+
+msgid "Salvar logs de debug para solução de problemas."
+msgstr "Salvar logs de debug para solução de problemas."
+
+msgid "Testar Conexão"
+msgstr "Testar Conexão"
+
+msgid "Testando..."
+msgstr "Testando..."
+
+msgid "Configurações"
+msgstr "Configurações"
+
+# Frontend Messages
+msgid "Método de Pagamento"
+msgstr "Método de Pagamento"
+
+msgid "Selecione um método"
+msgstr "Selecione um método"
+
+msgid "Cartão de Crédito/Débito"
+msgstr "Cartão de Crédito/Débito"
+
+msgid "Número de Telefone"
+msgstr "Número de Telefone"
+
+msgid "Digite seu número sem o código do país (258)"
+msgstr "Digite seu número sem o código do país (258)"
+
+msgid "Você será redirecionado para inserir os dados do cartão de forma segura."
+msgstr "Você será redirecionado para inserir os dados do cartão de forma segura."
+
+msgid "Por favor, selecione um método de pagamento."
+msgstr "Por favor, selecione um método de pagamento."
+
+msgid "Por favor, insira seu número de telefone."
+msgstr "Por favor, insira seu número de telefone."
+
+msgid "Número de telefone inválido."
+msgstr "Número de telefone inválido."
+
+msgid "Erro ao processar pagamento. Tente novamente."
+msgstr "Erro ao processar pagamento. Tente novamente."
+
+msgid "Número de telefone é obrigatório."
+msgstr "Número de telefone é obrigatório."
+
+msgid "Redirecionando para o pagamento..."
+msgstr "Redirecionando para o pagamento..."
+
+msgid "Clique aqui se não for redirecionado automaticamente"
+msgstr "Clique aqui se não for redirecionado automaticamente"
+
+# Payment Messages
+msgid "Pagamento do pedido #%s - %s"
+msgstr "Pagamento do pedido #%s - %s"
+
+msgid "Aguardando pagamento via Nhonga."
+msgstr "Aguardando pagamento via Nhonga."
+
+msgid "Aguardando confirmação do pagamento %s."
+msgstr "Aguardando confirmação do pagamento %s."
+
+msgid "Pagamento Nhonga incompleto. Valor esperado: %s, Valor pago: %s"
+msgstr "Pagamento Nhonga incompleto. Valor esperado: %s, Valor pago: %s"
+
+msgid "Pagamento Nhonga confirmado via %s. ID da transação: %s. Valor pago: %s"
+msgstr "Pagamento Nhonga confirmado via %s. ID da transação: %s. Valor pago: %s"
+
+msgid " (Taxa: %s, Recebido: %s)"
+msgstr " (Taxa: %s, Recebido: %s)"
+
+# Error Messages
+msgid "requer que o WooCommerce esteja instalado e ativo."
+msgstr "requer que o WooCommerce esteja instalado e ativo."
+
+msgid "Pedido não encontrado."
+msgstr "Pedido não encontrado."
+
+msgid "Chave da API é obrigatória."
+msgstr "Chave da API é obrigatória."
+
+msgid "Chave secreta é obrigatória."
+msgstr "Chave secreta é obrigatória."
+
+msgid "Erro na requisição"
+msgstr "Erro na requisição"
+
+# Payment Status
+msgid "Pagamento Iniciado"
+msgstr "Pagamento Iniciado"
+
+msgid "Verifique seu telefone e confirme o pagamento."
+msgstr "Verifique seu telefone e confirme o pagamento."
+
+msgid "Aguardando confirmação..."
+msgstr "Aguardando confirmação..."
+
+msgid "Pagamento Confirmado!"
+msgstr "Pagamento Confirmado!"
+
+msgid "Seu pagamento foi processado com sucesso."
+msgstr "Seu pagamento foi processado com sucesso."
+
+msgid "Pagamento Cancelado"
+msgstr "Pagamento Cancelado"
+
+msgid "O pagamento foi cancelado ou expirou."
+msgstr "O pagamento foi cancelado ou expirou."
+
+msgid "Tentar Novamente"
+msgstr "Tentar Novamente"
+
+msgid "Tempo Esgotado"
+msgstr "Tempo Esgotado"
+
+msgid "Não foi possível confirmar o pagamento. Verifique seu pedido ou tente novamente."
+msgstr "Não foi possível confirmar o pagamento. Verifique seu pedido ou tente novamente."
+
+msgid "Verificar Status"
+msgstr "Verificar Status"
+
+# Admin Notices
+msgid "Processando..."
+msgstr "Processando..."
+
+msgid "Por favor, preencha a chave da API e chave secreta."
+msgstr "Por favor, preencha a chave da API e chave secreta."
+
+msgid "Testando conexão..."
+msgstr "Testando conexão..."
+
+msgid "Conexão estabelecida com sucesso"
+msgstr "Conexão estabelecida com sucesso"
+
+msgid "Timeout - Verifique sua conexão"
+msgstr "Timeout - Verifique sua conexão"
+
+msgid "Erro desconhecido"
+msgstr "Erro desconhecido"
+
+# Log Messages
+msgid "Pagamento criado com sucesso"
+msgstr "Pagamento criado com sucesso"
+
+msgid "Falha ao criar pagamento"
+msgstr "Falha ao criar pagamento"
+
+msgid "Pagamento mobile criado com sucesso"
+msgstr "Pagamento mobile criado com sucesso"
+
+msgid "Falha ao criar pagamento mobile"
+msgstr "Falha ao criar pagamento mobile"
+
+msgid "Status verificado com sucesso"
+msgstr "Status verificado com sucesso"
+
+msgid "Falha ao verificar status"
+msgstr "Falha ao verificar status"
+
+msgid "Fazendo requisição para API"
+msgstr "Fazendo requisição para API"
+
+msgid "Erro na requisição HTTP"
+msgstr "Erro na requisição HTTP"
+
+msgid "Resposta da API recebida"
+msgstr "Resposta da API recebida"
+
+msgid "Código de resposta inválido"
+msgstr "Código de resposta inválido"
+
+msgid "Erro ao decodificar JSON"
+msgstr "Erro ao decodificar JSON"
+
+# Webhook Messages
+msgid "Webhook sem chave secreta"
+msgstr "Webhook sem chave secreta"
+
+msgid "Chave secreta inválida no webhook"
+msgstr "Chave secreta inválida no webhook"
+
+msgid "JSON inválido no webhook"
+msgstr "JSON inválido no webhook"
+
+msgid "Webhook com método inválido"
+msgstr "Webhook com método inválido"
+
+msgid "Webhook com corpo vazio"
+msgstr "Webhook com corpo vazio"
+
+msgid "Credenciais da API não configuradas"
+msgstr "Credenciais da API não configuradas"
+
+msgid "Webhook inválido"
+msgstr "Webhook inválido"
+
+msgid "Dados obrigatórios ausentes no webhook"
+msgstr "Dados obrigatórios ausentes no webhook"
+
+msgid "Pedido não encontrado para transação"
+msgstr "Pedido não encontrado para transação"
+
+msgid "Pagamento já processado anteriormente"
+msgstr "Pagamento já processado anteriormente"
+
+msgid "Valor pago insuficiente"
+msgstr "Valor pago insuficiente"
+
+# Plurals
+msgid "transação"
+msgid_plural "transações"
+msgstr[0] "transação"
+msgstr[1] "transações"
+
+msgid "pedido"
+msgid_plural "pedidos"
+msgstr[0] "pedido"
+msgstr[1] "pedidos"
+
+msgid "pagamento"
+msgid_plural "pagamentos"
+msgstr[0] "pagamento"
+msgstr[1] "pagamentos"
+
